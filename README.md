@@ -1,2 +1,2 @@
 # ST-HHOL
-Implementation of paper "Modeling Dynamic and Heterogeneous Crime Patterns via Online Hierarchical Hypergraph Learning".
+Implementation of paper "ST-HHOL: Spatio-Temporal Hierarchical Hypergraph Online Learning for Crime Prediction".
