@@ -1,5 +1,5 @@
 # ST-HHOL: Spatio-Temporal Hierarchical Hypergraph Online Learning for Crime Prediction 
-This repo provides the implementation code corresponding to our paper (NeurIPS submission 7222) entitled "ST-HHOL: Spatio-Temporal Hierarchical Hypergraph Online Learning for Crime Prediction". The code is implemented on Pytorch 2.0.0 server with an NVIDIA RTX 3090.
+This repo provides the implementation code corresponding to our paper (NeurIPS 2025 submission 7222) entitled "ST-HHOL: Spatio-Temporal Hierarchical Hypergraph Online Learning for Crime Prediction". The code is implemented on Pytorch 2.0.0 server with an NVIDIA RTX 3090.
 
 ![Framework](https://github.com/777Rebecca/ST-HHOL/blob/main/img/arch.jpg)
 
