@@ -5,7 +5,7 @@ This repo provides the implementation code corresponding to our paper (NeurIPS 2
 
 # Requirements
 - torch == 2.0.0
-- cuda 11.8
+- cuda version == 12.4
 - pandas==1.2.4
 - numpy == 1.19.1
 - torchvision==0.8.2
