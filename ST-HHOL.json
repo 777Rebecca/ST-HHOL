@@ -1,0 +1,29 @@
+{
+    "model_path": "res/model_record/",
+    "adj_path":"data/adj/",
+    "save_data_path":"model",
+    "all_datapath":"data/his_data.npz",
+    "logname": "ST-HHOL",
+    "begin_month":5,
+    "end_month":14,
+
+    "mode":"online",
+    "seq_len":7,
+    "horizon":1,
+    "bs":32,
+    "learning_method":"online",
+    "ewc_lambda": 10,
+    "input_dim":24,
+    "output_dim":4,
+    "skip_dim": 256,
+    "end_dim": 256,
+    "fintue_lr":1e-3,
+    "hidden_channels": 16,
+    "dilation_channels": 128,
+    "self_or_learning":true,
+    "init":true,
+    "sur_save_model_path": "res/model_record/",
+
+    "lrate":0.001
+    
+}
