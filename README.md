@@ -58,5 +58,12 @@ Model hyperparameters:
 # Train
 <pre><code> python main.py</code></pre>
 
+# Code Reference
+We would like to thank these authors for their excellent work and codebase:
+
+DLF: https://github.com/UnderReview24/DLF
+
+CaST: https://github.com/yutong-xia/CaST
+
 
 
